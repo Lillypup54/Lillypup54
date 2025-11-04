@@ -1,0 +1,17 @@
+/* highlight.css - Utility for text highlighting/underline */
+.text-highlight {
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+  transition: background-size 0.7s cubic-bezier(0.25,1,0.5,1);
+  position: relative;
+  --line-size: 0.15em;
+  background-image: linear-gradient(
+    transparent calc(100% - var(--line-size)),
+    #fff var(--line-size)
+  );
+  color: #fff;
+}
+
+.text-highlight.active {
+  background-size: 100% 100%;
+}
