@@ -13,7 +13,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       {/* Grey section below Hero */}
-  <AboutSection />
+      <AboutSection />
     </>
   );
 }
